@@ -23,3 +23,5 @@ https://ibanknatoprad.github.io/three.js/docs/#examples/ko/controls/
 
 https://ibanknatoprad.github.io/three.js/docs/#examples/zh/utils/BufferGeometryUtils
 
+https://ibanknatoprad.github.io/three.js/examples/#misc_controls_fly
+
